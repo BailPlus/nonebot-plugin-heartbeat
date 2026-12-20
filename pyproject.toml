@@ -1,0 +1,18 @@
+[project]
+name = "nonebot-plugin-heartbeat"
+version = "1.0"
+description = "机器人心跳，通过每间隔一段时间向指定账号发送1条主动消息的方式，让机器人维护者知道机器人现在在线，以便及时发现机器人掉线的情况"
+readme = "README.md"
+authors = [
+    { name = "Bail", email = "2915289604@qq.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "nonebot-adapter-onebot>=2.4.6",
+    "nonebot-plugin-apscheduler>=0.5.0",
+    "nonebot2>=2.5.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
